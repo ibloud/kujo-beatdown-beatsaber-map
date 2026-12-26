@@ -24,7 +24,21 @@
         .text-glow {
             text-shadow: 0 0 10px rgba(239, 68, 68, 0.5), 0 0 20px rgba(239, 68, 68, 0.3);
         }
-    </style>
+    
+/* Related rhythm-learning routes: existing project palette and native links. */
+.rhythm-routes{font-size:1.25rem;line-height:1.7;overflow-wrap:anywhere;text-align:left}
+.rhythm-routes h2{font-size:clamp(1.7rem,4vw,2.25rem);line-height:1.2;margin:0 0 1rem}
+.rhythm-routes h3{font-size:1.5rem;line-height:1.3;margin:1.5rem 0 .8rem}
+.rhythm-route-list{list-style:none;margin:1.25rem 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.rhythm-route-list li{min-width:0;padding:1rem;margin:0;border:1px solid;border-radius:.5rem}
+.rhythm-routes p,.rhythm-route-list p{font-size:inherit;line-height:inherit;max-width:65ch;margin:.5em 0 1em}
+.rhythm-routes a{display:inline-block;min-block-size:48px;align-content:center;text-decoration:underline;text-underline-offset:.2em;max-width:100%;white-space:normal}
+.rhythm-routes a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media(max-width:750px){.rhythm-route-list{grid-template-columns:minmax(0,1fr)}}
+.rhythm-route-list li{background:#171717;border-color:#525252}
+.rhythm-routes a{color:#fca5a5}
+.rhythm-routes a:hover{color:#fff}
+</style>
 </head>
 <body class="text-gray-100 font-sans selection:bg-red-600 selection:text-white">
 
@@ -39,6 +53,7 @@
                 Step-by-step instructions and references for mapping Ren's legendary, high-tension diss track into Beat Saber.
             </p>
             <div class="mt-8 flex flex-wrap justify-center gap-4">
+                <a href="#rhythm-learning" class="px-6 py-3 bg-neutral-900 border border-neutral-800 hover:border-red-600/50 transition text-gray-300 font-semibold rounded-md">Related learning experiences</a>
                 <a href="#mapping-steps" class="px-6 py-3 bg-red-600 hover:bg-red-700 transition text-white font-semibold rounded-md shadow-lg shadow-red-900/30">
                     View Mapping Steps
                 </a>
@@ -62,6 +77,22 @@
     </header>
 
     <main class="max-w-5xl mx-auto px-6 py-12 space-y-16">
+
+        
+<section class="rhythm-routes" id="rhythm-learning" aria-labelledby="rhythm-learning-title">
+<h2 id="rhythm-learning-title">Find your rhythm · related learning experiences</h2>
+<p>Choose what you want to try today. These are flexible ways to learn, not fixed learning styles or a required sequence. Switch routes whenever you want; the experiences are independent, not one shared game or progress system.</p>
+<p><a href="https://ceo.loptrlab.com/ren-rhapsody/journey.html#rhythm-learning">Return to the Ren Rhapsody journey hub</a></p>
+<ul class="rhythm-route-list">
+<li><a href="https://ceo.loptrlab.com/ren-rhapsody/play/">Ren Rhapsody · movement and exploration</a><p>Move and jump through First Movement; optional timing assist and click-to-move. Quiet Beat is unscored; the island remains a concept.</p><a href="https://ceo.loptrlab.com/ren-rhapsody/quiet-beat/">Quiet Beat</a></li>
+<li><a href="https://ceo.loptrlab.com/ren-tap-tap-revenge/lesson.html">Tap Tap Revenge · timing and code</a><p>Practice the original motif using a keyboard or touch, change its parameters, or advance untimed. The three-lane canvas is visual.</p><a href="https://ceo.loptrlab.com/ren-tap-tap-revenge/">Rhythm prototype</a></li>
+<li><a href="https://ceo.loptrlab.com/tarantula-clone-hero/">Tarantula / Johnson · recording and production</a><p>Find a starting point for playing, recording, creative coding or game making. Johnson is a scripted tutor; the Clone Hero chart remains an unverified template.</p><a href="https://ceo.loptrlab.com/tarantula-clone-hero/tutor.html">Open Johnson</a></li>
+<li><a href="https://ceo.loptrlab.com/kujo-beatdown-beatsaber-map/game/">Kujo Beatdown · movement and visual mapping</a><p>Try the original two-side browser timing demo with keyboard or touch. The Beat Saber mapping project is separate; no VR release is claimed.</p><a href="https://ceo.loptrlab.com/kujo-beatdown-beatsaber-map/">Mapping hub</a></li>
+</ul>
+<h3>Music you can use</h3>
+<p>Start with the original exercises above or discover archival sounds through <a href="https://ceo.loptrlab.com/ecosystem/projects/pixie-creator/#archive">PIXIE Creator OS</a> and <a href="https://citizen-dj.labs.loc.gov/guide/">Citizen DJ (Library of Congress)</a>. Citizen DJ offers selected reusable sounds; check the item and collection terms, including attribution. The <a href="https://citizen-dj.labs.loc.gov/loc-fma/use/">public-domain-dedicated Free Music Archive selection</a> is one starting point.</p>
+<p>Keep source, rights notes and required credit. Check the composition, recording, arrangement, chart, game/video synchronization and redistribution rights before sharing. Artist songs remain credited listening references unless cleared. There is no connected music catalog or automatic import here. <a href="https://loptrlab.com/training/tracks/audio.html#rhythm-and-preservation">Learn rhythm and preservation in Training</a>.</p>
+</section>
 
         <!-- Videos & Reference Section -->
         <section class="space-y-6">
@@ -238,7 +269,7 @@
                     </span>
                     <h3 class="text-xl font-bold text-white">Submit to BeatSaver</h3>
                     <p class="text-gray-400 mt-2 leading-relaxed">
-                        Package your finished map difficulty files together along with your custom V3 lightshow and publish to <strong>BeatSaver</strong> to let the entire VR community enjoy the experience.
+                        Before packaging or publishing to <strong>BeatSaver</strong>, confirm the platform rules and obtain the necessary rights for every recording, composition, chart, and asset. This mapping project does not grant those permissions.
                     </p>
                 </div>
             </div>
